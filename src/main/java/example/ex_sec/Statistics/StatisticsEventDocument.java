@@ -13,4 +13,5 @@ public class StatisticsEventDocument {
     private String payloadJson; // JSON строка с данными события
     private Long userId;
     private String createdAt; // ISO-строка времени
+    public StatisticsEventDocument() {}
 }
